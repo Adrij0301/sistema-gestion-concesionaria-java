@@ -2,7 +2,6 @@
 
 Guía de cómo descargar, configurar y ejecutar sistema.
 
----
 
 ## Requisitos
 
@@ -21,7 +20,7 @@ lib/jfreechart-1.0.19.jar
 src/database/mysql-connector-j-8.0.32.jar
 ```
 
----
+
 
 ## Descargar el proyecto
 
@@ -52,7 +51,6 @@ lib/
 .
 ```
 
----
 
 ## Importar la base de datos
 
@@ -82,7 +80,7 @@ Concesionaria
 
 Con esto se crearan las tablas necesarias para utilizar el sistema, también agrega datos de demostración, inventario, ventas y un administrador inicial.
 
----
+
 
 ## Configurar la conexión con MySQL
 
@@ -94,7 +92,7 @@ src/database/conexion.java
 
 Dentro de esta clase deberas de colocar tus credenciales correctamente
 
----
+
 
 ## Abrir el proyecto en NetBeans
 
@@ -111,7 +109,6 @@ Concesionaria
 -  Presiona `Open Project`.
 
 
----
 
 ## Configurar las bibliotecas
 
@@ -142,7 +139,6 @@ lib/jfreechart-1.0.19.jar
 src/database/mysql-connector-j-8.0.32.jar
 ```
 
----
 
 ## Clase principal
 

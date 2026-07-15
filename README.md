@@ -29,60 +29,49 @@ Una vez ejecutada la aplicación, el sistema cuenta con un formulario de inicio 
 </tr>
 </table>
 
-
 ### Submenús disponibles
 
 Cada apartado del Menú cuenta con submenús para el acceso de diferentes áreas, por ejemplo, **Ventas, clientes, tarjetas, direcciones, automóviles, reportes y cuenta**.
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <img src="src/img/git/AppMenuVentas.png" alt="Submenú de ventas" width="100%">
-      <br>
-      <strong>Ventas</strong>
-    </td>
-    <td align="center" width="50%">
-      <img src="src/img/git/AppMenuClientes.png" alt="Submenú de clientes" width="100%">
-      <br>
-      <strong>Clientes</strong>
-    </td>
+  <td align="center" width="25%">
+  <img src="src/img/git/AppMenuVentas.png" alt="Submenú de ventas" width="100%">
+  <br>
+  </td>
+
+  <td align="center" width="25%">
+  <img src="src/img/git/AppMenuClientes.png" alt="Submenú de clientes" width="100%">
+  <br>
+  </td>
+
+  <td align="center" width="25%">
+  <img src="src/img/git/AppMenuTarjetas.png" alt="Submenú de tarjetas" width="100%">
+  <br>
+  <strong>Tarjetas</strong>
+  </td>
+
+  <td align="center" width="25%">
+  <img src="src/img/git/AppMenuDireccion.png"malt="Submenú de direcciones"mwidth="100%">
+  <br>
+  </td>
   </tr>
+
   <tr>
-    <td align="center" width="50%">
-      <img src="src/img/git/AppMenuTarjetas.png" alt="Submenú de tarjetas" width="100%">
-      <br>
-      <strong>Tarjetas</strong>
-    </td>
-    <td align="center" width="50%">
-      <img src="src/img/git/AppMenuDireccion.png" alt="Submenú de direcciones" width="100%">
-      <br>
-      <strong>Direcciones</strong>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="src/img/git/AppMenuAutos.png" alt="Submenú de automóviles" width="100%">
-      <br>
-      <strong>Automóviles</strong>
-    </td>
-    <td align="center" width="50%">
-      <img src="src/img/git/AppMenuReportes.png" alt="Submenú de reportes" width="100%">
-      <br>
-      <strong>Reportes</strong>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="src/img/git/AppMenuCuenta.png" alt="Submenú de cuenta" width="100%">
-      <br>
-      <strong>Cuenta</strong>
-    </td>
-    <td align="center" width="50%">
-      <br><br>
-      <strong>Acceso organizado por módulos</strong>
-      <br><br>
-      Cada sección muestra únicamente las operaciones disponibles para el administrador.
-    </td>
+  <td align="center" width="25%">
+  <img src="src/img/git/AppMenuAutos.png" alt="Submenú de automóviles" width="100%">
+  <br>
+  </td>
+
+  <td align="center" width="25%">
+  <img src="src/img/git/AppMenuReportes.png" alt="Submenú de reportes" width="100%">
+  <br>
+  </td>
+
+  <td align="center" width="25%">
+  <img src="src/img/git/AppMenuCuenta.png" alt="Submenú de cuenta" width="100%">
+  <br>
+  </td>
   </tr>
 </table>
 
@@ -93,26 +82,22 @@ A continuación se muestran algunos ejemplos de formularios utilizados para crea
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="src/img/git/CrearCliente.png" alt="Crear cliente" width="100%">
+      <img src="src/img/git/CrearCLiente.png" alt="Crear cliente" width="100%">
       <br>
-      <strong>Crear cliente</strong>
     </td>
     <td align="center" width="50%">
       <img src="src/img/git/CrearDireccion.png" alt="Crear dirección" width="100%">
       <br>
-      <strong>Crear dirección</strong>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <img src="src/img/git/CrearTarjeta.png" alt="Crear tarjeta" width="100%">
       <br>
-      <strong>Crear tarjeta</strong>
     </td>
     <td align="center" width="50%">
       <img src="src/img/git/CrearAuto.png" alt="Crear automóvil" width="100%">
       <br>
-      <strong>Crear automóvil</strong>
     </td>
   </tr>
 </table>
@@ -185,7 +170,7 @@ El formulario de venta reúne la información del automóvil, el cliente, su dir
 - Cierre de sesión.
 - Regreso al formulario de inicio de sesión.
 
----
+
 
 ## Tecnologías utilizadas
 
@@ -197,8 +182,6 @@ El formulario de venta reúne la información del automóvil, el cliente, su dir
 - **JFreeChart 1.0.19**
 - **JCommon 1.0.23**
 
----
-
 
 ---
 
@@ -207,12 +190,3 @@ El formulario de venta reúne la información del automóvil, el cliente, su dir
 La configuración completa de MySQL, NetBeans y las bibliotecas se encuentra en:
 
 [Consultar la guía de instalación](INSTALACION.md)
-
----
-
-## Credenciales de Inicio de Sesión
-
-```text
-Correo: admin@prueba.com
-Contraseña: administrador
-```
