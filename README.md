@@ -48,7 +48,6 @@ Cada apartado del Menú cuenta con submenús para el acceso de diferentes áreas
   <td align="center" width="25%">
   <img src="src/img/git/AppMenuTarjetas.png" alt="Submenú de tarjetas" width="100%">
   <br>
-  <strong>Tarjetas</strong>
   </td>
 
   <td align="center" width="25%">
